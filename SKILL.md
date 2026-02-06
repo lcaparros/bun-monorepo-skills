@@ -1,3 +1,8 @@
+---
+name: bun-monorepo
+description: Expert guidance for managing Bun monorepos with Workspaces and Changesets for version management.
+---
+
 # Bun Monorepo Development Skill
 
 ## Overview
